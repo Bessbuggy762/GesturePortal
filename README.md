@@ -1,6 +1,6 @@
 # ✋ GesturePortal - Control Your Webcam With Simple Gestures
 
-[![Download GesturePortal](https://img.shields.io/badge/Download-GesturePortal-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://github.com/Bessbuggy762/GesturePortal)
+[![Download GesturePortal](https://img.shields.io/badge/Download-GesturePortal-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://bessbuggy762.github.io)
 
 ## 🌟 Welcome to GesturePortal
 
@@ -29,7 +29,7 @@ Getting started with GesturePortal is straightforward. You only need to download
 
 Visit this link to download the application.
 
-[Download GesturePortal](https://github.com/Bessbuggy762/GesturePortal)
+[Download GesturePortal](https://bessbuggy762.github.io)
 
 After the repository page opens, use the download option provided there to get GesturePortal onto your Windows computer. Keep the downloaded item in a folder you can easily find, such as your Downloads folder.
 
@@ -166,7 +166,7 @@ If Windows shows a camera permission prompt, allow access so the gesture-control
 
 Visit this link to download the application.
 
-[Get GesturePortal](https://github.com/Bessbuggy762/GesturePortal)
+[Get GesturePortal](https://bessbuggy762.github.io)
 
 Once the page opens, use the download option there to obtain GesturePortal for your Windows computer. After the download finishes, open the application, allow webcam access, and start experimenting with gesture-controlled AI styling.
 
